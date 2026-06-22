@@ -1,0 +1,11 @@
+{
+  "name": "Aditya-L1 Solar Flare Monitor & Forecaster",
+  "description": "Physics-informed nowcasting and forecasting system for solar flares using Aditya-L1 SoLEXS (SXR) and HEL1OS (HXR) spectral telemetry, incorporating Neupert effect modeling, Quasi-Periodic Pulsation (QPP) detection, and automated GOES-equivalent multi-class forecasting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
